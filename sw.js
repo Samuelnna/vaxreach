@@ -1,4 +1,4 @@
-const CACHE = 'vaxreach-shell-v3';
+const CACHE = 'vaxreach-shell-v4';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './assets/icon.svg', './enhancements.js'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));

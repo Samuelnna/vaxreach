@@ -4,18 +4,17 @@
 
 ## Run it
 
-Serve the repository over HTTPS (for example, GitHub Pages) or on `localhost` for the local sign-in and service worker. Opening the app as a `file://` page will not support those features. After deployment, open the site once and refresh after the service worker installs to load the cached offline app shell and child-card tools.
+Serve the repository over HTTPS (for example, GitHub Pages) or on `localhost` for the local sign-in and service worker. Open the app once online and refresh after service-worker installation to load the latest offline app shell and tools.
 
 ## Features
 
 - Local sign-in and account creation for this browser/device; records are separated between local accounts.
-- Create mother and child records with birth date, guardian, community, contact, and care notes.
-- In **Children’s vaccination cards** on the Overview or Families page, select **Generate vaccination code** for a child. Codes use the `VXR-…` format, are saved locally, and can be copied.
-- Print or save each child’s vaccination card as PDF, including their code, family details, and vaccination records.
+- Optional **Vaccination code** input on the sign-in screen. Enter a child’s `VXR-…` code and sign in normally; VAXREACH searches only the signed-in local account and highlights the matching card in Families. The code is not an alternative to signing in.
+- In **Children’s vaccination cards** on Overview or Families, select **Generate vaccination code** for a child. Codes are saved locally and can be copied.
+- Print or save each child’s vaccination card as PDF with the code, family details, and recorded doses.
 - Record vaccinations, doses, clinic, and next-dose dates recommended by a health worker.
 - Schedule and review clinic appointments; search/filter family records.
-- Date-based reminders and care overview calculated on-device.
-- Export a JSON backup and restore it on this device.
+- Date-based reminders and care overview calculated on-device; export and restore local JSON backups.
 - Responsive navigation sidebar: desktop collapse/expand, active page states, account profile, sign-out, and a mobile slide-out menu.
 
 ## Clinic and privacy limitations
